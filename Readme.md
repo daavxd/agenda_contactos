@@ -10,13 +10,16 @@ Aplicación web desarrollada en **PHP** y **MySQL** para gestionar contactos per
 ## Capturas de pantalla
 
 ### Inicio de sesión
-### Inicio de sesión y credenciales
-![Inicio de sesión y credenciales](Capturas/acp%20agenda.png)
+### Inicio de sesión
+
+![Inicio de sesión y credenciales](capturas/acp%20agenda.png)
 
 ### Panel principal de contactos
+
 ![Panel principal de contactos](capturas/acp%20agenda.png)
 
 ### Modificar contacto
+
 ![Modificar contacto](capturas/cap%20editar.png)
 
 * **Inicio de sesión (`login_db.php`):** Pantalla de autenticación `UTPL - Agenda` con campos de correo electrónico y contraseña y acceso al registro.
