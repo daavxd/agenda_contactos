@@ -10,9 +10,7 @@ Aplicación web desarrollada en **PHP** y **MySQL** para gestionar contactos per
 ## Capturas de pantalla
 
 ### Inicio de sesión
-### Inicio de sesión
 
-### Inicio de sesión
 
 ![Inicio de sesión y credenciales](Capturas/cap%20user%20y%20password.png)
 
