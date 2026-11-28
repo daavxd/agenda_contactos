@@ -1,13 +1,14 @@
 <?php
-$servidor = "localhost";
-$usuario_db = "root";
-$password_db = "";
-$base_datos = "agenda_contactos"; // <-- Asegúrate de que tenga este nombre exacto
+$host = "sql202.infinityfree.com";
+$usuario = "if0_43509652";
+$password = "Daav2006";
+$bd = "if0_43509652_agenda_contactos";
 
-try {
-    $conexion = new PDO("mysql:host=$servidor;dbname=$base_datos;charset=utf8", $usuario_db, $password_db);
-    $conexion->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-} catch (PDOException $error_conexion) {
-    die("Fallo en la conexión a la base de datos: " . $error_conexion->getMessage());
+$conexion = mysqli_connect($host, $usuario, $password, $bd);
+
+if (!$conexion) {
+    die("Error de conexión a la base de datos: " . mysqli_connect_error());
 }
+
+mysqli_set_charset($conexion, "utf8mb4");
 ?>
