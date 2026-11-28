@@ -11,7 +11,7 @@ Aplicación web desarrollada en **PHP** y **MySQL** para gestionar contactos per
 
 ### Inicio de sesión
 ### Inicio de sesión y credenciales
-![Inicio de sesión y credenciales](capturas/cap%20user%20y%20password.png)
+![Inicio de sesión y credenciales](Capturas/acp agenda.png)
 
 ### Panel principal de contactos
 ![Panel principal de contactos](capturas/acp%20agenda.png)
